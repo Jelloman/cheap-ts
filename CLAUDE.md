@@ -14,30 +14,30 @@ This is an **npm workspace** with multiple packages. TypeScript is configured wi
 
 ```bash
 # From workspace root (builds all packages)
-yarn run build
+npm run build
 
 # Build individual packages (recommended during development)
-cd packages/cheap-core && yarn install && yarn run build
-cd packages/cheap-json && yarn install && yarn run build
+cd packages/cheap-core && npm install && npm run build
+cd packages/cheap-json && npm install && npm run build
 
 # Clean build artifacts
-yarn run clean
+npm run clean
 ```
 
 ### Running Tests
 
 ```bash
 # From workspace root
-yarn run test
+npm run test
 
 # Individual package
-cd packages/cheap-core && yarn run test
+cd packages/cheap-core && npm run test
 ```
 
 ### Linting and Formatting
 
 ```bash
-yarn run lint
+npm run lint
 npm run format
 ```
 
